@@ -1,0 +1,16 @@
+[
+  {"question": "How many days do I have to return a bike?", "source": "returns-and-refunds.md", "must_contain": "30 days"},
+  {"question": "How long do refunds take?", "source": "returns-and-refunds.md", "must_contain": "5 business days"},
+  {"question": "Can I return a custom built bike?", "source": "returns-and-refunds.md", "must_contain": "Custom-built"},
+  {"question": "How do I start a return?", "source": "returns-and-refunds.md", "must_contain": "Request Return"},
+  {"question": "How long is the frame warranty?", "source": "warranty.md", "must_contain": "5-year"},
+  {"question": "How long is the e-bike battery covered?", "source": "warranty.md", "must_contain": "500 full charge"},
+  {"question": "How do I make a warranty claim?", "source": "warranty.md", "must_contain": "warranty@northwind.example"},
+  {"question": "How much is express delivery?", "source": "shipping.md", "must_contain": "9.99"},
+  {"question": "Do you ship internationally?", "source": "shipping.md", "must_contain": "International shipping"},
+  {"question": "What do I need to assemble when the bike arrives?", "source": "shipping.md", "must_contain": "handlebars"},
+  {"question": "What tyre pressure for a mountain bike?", "source": "maintenance.md", "must_contain": "25 to 35 PSI"},
+  {"question": "How often should I oil my chain?", "source": "maintenance.md", "must_contain": "100 miles"},
+  {"question": "What does a basic service cost?", "source": "maintenance.md", "must_contain": "45 pounds"},
+  {"question": "When should I replace brake pads?", "source": "maintenance.md", "must_contain": "grinding"}
+]
